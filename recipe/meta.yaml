@@ -1,13 +1,13 @@
 {% set name = "scheil" %}
-{% set version = "0.3.0" %}
-{% set sha256 = "f029d19f22c073f47440189c335f4fd9dd3fc6eb8a00acf726d80d7b9da14e1a" %}
+{% set version = "0.4.0" %}
+{% set sha256 = "248ff484e7ca5e7250d9272a4bceb3bcbcb53ac34bb1ca1f5f6c78f62c50dfc9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
